@@ -16,3 +16,5 @@ Output
 _© 2022 XYZ, Inc._
 
 - Fixed minor typo in documentation.
+
+- Fixed minor typo in documentation.
